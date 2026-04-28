@@ -1,0 +1,116 @@
+.panel {
+  width: 315px;
+  flex-shrink: 0;
+  padding: 16px 12px;
+  overflow-y: auto;
+  border-right: 1.5px solid var(--border);
+  display: flex; flex-direction: column; gap: 16px;
+  transition: background 0.3s ease;
+}
+
+.sectionTitle {
+  font-size: 13px; font-weight: 700; color: var(--text);
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.arrows { display: flex; gap: 4px; }
+.arrowBtn {
+  width: 22px; height: 22px;
+  border: 1.5px solid var(--border);
+  background: none; border-radius: 5px;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  color: var(--text-muted); font-size: 11px;
+  transition: all 0.2s ease;
+  font-family: 'DM Sans', sans-serif;
+}
+.arrowBtn:hover { border-color: var(--accent); color: var(--accent); }
+
+.liveCard {
+  background: var(--panel-bg);
+  border: 1.5px solid var(--border);
+  border-radius: 12px; padding: 12px;
+  transition: background 0.3s ease;
+}
+.liveLeague { font-size: 10px; color: var(--text-muted); text-align: center; margin-bottom: 8px; font-weight: 500; }
+.liveTeams { display: flex; align-items: center; justify-content: space-between; }
+.liveTeam { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.teamLogo {
+  width: 36px; height: 36px; border-radius: 50%; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; font-size: 14px;
+}
+.teamLogoImg { object-fit: contain; border-radius: 50%; }
+.teamNameSm { font-size: 10px; color: var(--text-muted); font-weight: 500; }
+
+.scoreBox { text-align: center; }
+.scoreMain {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 28px; letter-spacing: 2px;
+  color: var(--text); line-height: 1;
+}
+.scoreTime { display: flex; align-items: center; gap: 4px; justify-content: center; margin-top: 4px; }
+.scoreTime span { font-size: 10px; color: var(--text-muted); }
+
+.liveDot {
+  width: 6px; height: 6px; background: #FF4444;
+  border-radius: 50%; display: inline-block;
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+.oddsRow { display: flex; gap: 4px; margin-top: 10px; }
+.oddBtn {
+  flex: 1; padding: 5px 0;
+  background: var(--score-bg);
+  border: 1.5px solid var(--border);
+  border-radius: 6px; font-size: 11px; font-weight: 600;
+  color: var(--text); cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'DM Sans', sans-serif;
+}
+.oddBtn:hover { border-color: var(--accent); color: var(--accent); background: rgba(245,166,35,0.08); }
+
+.leagueSection { }
+.leagueHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.leagueName { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: var(--text); }
+.leagueCountry { font-size: 10px; color: var(--text-muted); font-weight: 400; }
+.chevronBtn { background: none; border: none; cursor: pointer; color: var(--text-muted); font-size: 12px; }
+
+.table { width: 100%; border-collapse: collapse; }
+.table th {
+  font-size: 9px; color: var(--text-muted); font-weight: 600;
+  text-align: center; padding: 3px 2px;
+  background: var(--table-header);
+}
+.table th:first-child { text-align: left; padding-left: 6px; }
+.table td {
+  font-size: 10px; padding: 4px 2px;
+  text-align: center; border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.table td:first-child { text-align: left; padding-left: 6px; }
+.table tr:last-child td { border-bottom: none; }
+
+.teamRow { display: flex; align-items: center; gap: 4px; }
+.teamDot {
+  width: 16px; height: 16px; border-radius: 50%;
+  font-size: 8px; display: flex; align-items: center;
+  justify-content: center; color: white; flex-shrink: 0;
+}
+.pts { font-weight: 700; color: var(--accent); }
+
+.trendingCard {
+  background: var(--panel-bg);
+  border: 1.5px solid var(--border);
+  border-radius: 10px; padding: 10px;
+  display: flex; align-items: center; gap: 8px;
+  transition: background 0.3s ease;
+}
+.trendingLeague { font-size: 9px; color: var(--text-muted); text-align: center; }
+.trendingRow { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; }
+.tLogo {
+  width: 28px; height: 28px; border-radius: 50%; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; font-size: 10px;
+}
+.tScore { font-family: 'Bebas Neue'; font-size: 18px; color: var(--text); }
+.tTime { font-size: 9px; color: var(--text-muted); text-align: center; display: flex; align-items: center; gap: 3px; justify-content: center; }

@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #FAF8F4;
+  --sidebar-bg: #FAF8F4;
+  --panel-bg: #FFFFFF;
+  --border: #EBEBEB;
+  --text: #1A1A1A;
+  --text-muted: #888;
+  --accent: #F5A623;
+  --accent-dark: #E09010;
+  --score-bg: #F0F0F0;
+  --nav-bg: #FFFFFF;
+  --nav-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --table-header: #F5F5F5;
+  --sidebar-icon: #BBBBBB;
+  --match-bg: #FFFFFF;
+  --match-hover: #FFF8EC;
+}
+
+[data-theme="dark"] {
+  --bg: #1A1F2E;
+  --sidebar-bg: #151924;
+  --panel-bg: #1E2436;
+  --border: #2A3148;
+  --text: #F0F0F0;
+  --text-muted: #6B7A99;
+  --score-bg: #252D42;
+  --nav-bg: #151924;
+  --nav-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  --table-header: #252D42;
+  --sidebar-icon: #3D4D6A;
+  --match-bg: #1E2436;
+  --match-hover: #242B3D;
+}
+
+html, body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
