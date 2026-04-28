@@ -27,14 +27,6 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000)
 
-## Deploy on Vercel
-
-Click the button below or run:
-
-```bash
-npx vercel
-```
-
 ## Design
 
 Faithfully recreated from Figma design with both light (amber/yellow) and dark (navy) themes. Toggle between themes using the 🌙 button in the navbar.
